@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Raymond Extension",
+  "version": "1.0",
+  "description": "Simple extension by Raymond Wilfred",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
